@@ -362,4 +362,97 @@ section {
     padding-left: 20px;
     padding-right: 20px;
 }
+.last {
+  background-color:rgb(240, 216, 172); /* light background so text is visible */
+  padding: 60px 20px;
+  text-align: center;
+  margin-left: 150px;
+  margin-right: 150px;
+}
 
+.last .cont {
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+.last h1 {
+  font-size: 2.5rem;
+  font-weight: 700;
+  color: #111; /* make sure text is dark */
+  margin-bottom: 20px;
+}
+
+.last p {
+  font-size: 1.2rem;
+  color: #333;
+  margin-bottom: 30px;
+  line-height: 1.6;
+}
+
+.btn-gb {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  background-color: green;
+  color: #fff;
+  border: none;
+  padding: 12px 25px;
+  font-size: 1rem;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+.btn-gb img {
+  width: 16px;
+  height: 16px;
+}
+
+.btn-gb:hover {
+  background-color: #3730a3;
+}
+
+.feat {
+  font-weight: 500;
+  color: #555;
+  margin-top: 20px;
+  font-size: 1rem;
+}
+.site-footer {
+    display: flex;
+    background-color: #0a2540;
+    margin-top: 50px;
+    width:100%;
+    justify-content: space-between;
+    margin-top: 100px;
+    background-size: 300px;
+}
+.footer-middle a {
+  color: #fff;
+  text-decoration: none;
+  margin: 0 5px;
+}
+
+.footer-middle a:hover {
+  text-decoration: underline;
+}
+.footer-bottom{
+    
+    text-align: center;
+    /* margin-right: 500px; */
+}
+.social {
+    margin-top: 130px;
+    margin-right: 100px;
+}
+.only {
+    margin-top: 200px;
+   
+    align-items: center;
+}
+.footimg {
+    width:20px;
+    height:20px;
+    margin-top:200px ;
+    margin-left: 100px;
+}
