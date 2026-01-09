@@ -172,3 +172,58 @@ p {
 .down {
     margin-top: 20px;
 }
+.section.content-2 {
+  background-color: white;
+  padding: 80px 20px;
+  text-align: center;
+}
+
+/* Heading area */
+.section.content-2 h1 {
+  color: #1f4fd8;
+  font-size: 40px;
+  margin-bottom: 12px;
+}
+
+.section.content-2 > div:first-child p {
+  color: #9ca3af;
+  font-size: 16px;
+  max-width: 700px;
+  margin: 0 auto 60px;
+}
+
+/* Card container */
+.card-info {
+  display: flex;
+  gap: 30px;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+/* Individual cards */
+.card-info div {
+  background: #fff;
+  width: 260px;
+  padding: 35px 25px;
+  border-radius: 12px;
+  box-shadow: 0 0 0 1px #e5e7eb;
+  transition: transform 0.3s ease;
+}
+
+.card-info div:hover {
+  transform: translateY(-6px);
+}
+
+/* Card title */
+.card-info h3 {
+  font-size: 20px;
+  color: #111827;
+  margin-bottom: 12px;
+}
+
+/* Card text */
+.card-info p {
+  font-size: 14px;
+  color: #6b7280;
+  line-height: 1.6;
+}
