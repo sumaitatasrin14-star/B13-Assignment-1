@@ -112,7 +112,7 @@ h1 span {
     color: #22c55e;
 }
 
-/* Paragraph */
+/* Paragraph 1*/
 p {
     font-size: 18px;
     color: #cbd5e1;
@@ -155,7 +155,7 @@ p {
     color: #0f172a;
 }
 
-/* ===== RESPONSIVE ===== */
+/*  RESPONSIVE */
  @media(max-width: 768px) {
     header {
         padding: 15px 30px;
@@ -201,7 +201,7 @@ color: #ffffff;
     background-color:#ffffff; /* dark background */
 }
 
-/* ===== CARD STYLE ===== */
+/* CARD */
 .card-info > div {
     background: #ffffff;
     border-radius: 20px;
@@ -215,7 +215,7 @@ color: #ffffff;
     transform: translateY(-10px);
 }
 
-/* ===== ICON STYLE ===== */
+/*  ICON  */
 .icon {
     width: 56px;
     height: 56px;
@@ -261,20 +261,20 @@ color: #ffffff;
         padding: 60px 20px;
     }
 }
-/* ===== SECTION BASE ===== */
+/* SECTION BASE  */
 section {
   padding: 80px 0;
   background: #fff;
 }
 
-/* ===== MAIN CONTAINER ===== */
+/*  MAIN CONTAINER  */
 .container12 {
   width: 90%;
   max-width: 1200px;
   margin: 0 auto;
 }
 
-/* ===== TOP GRAPHIC ===== */
+
 .light {
   max-width: 613px;
   height: 822;
@@ -309,7 +309,7 @@ section {
   margin-bottom: 24px;
 }
 
-/* ===== FEATURE LIST ===== */
+/* FEATURE LIST */
 .features {
   list-style: none;
   padding: 0;
@@ -317,13 +317,13 @@ section {
   max-width: 520px;
 }
 
-.features li {
+/* .features li {
   display: grid;
-  grid-template-columns: 20px 1fr; /* icon | text */
+  grid-template-columns: 20px 1fr; 
   column-gap: 12px;
   margin-bottom: 14px;
   
-}
+} */
 
 .features li img {
   width: 18px;
@@ -339,7 +339,7 @@ section {
   color: #0a2540;
 }
 
-/* ===== RESPONSIVE ===== */
+/* RESPONSIVE  */
 @media (max-width: 768px) {
   .container12 h1 {
     font-size: 32px;
@@ -363,7 +363,7 @@ section {
     padding-right: 20px;
 }
 .last {
-  background-color:rgb(240, 216, 172); /* light background so text is visible */
+  background-color:rgb(240, 216, 172); 
   padding: 60px 20px;
   text-align: center;
   margin-left: 150px;
@@ -378,7 +378,7 @@ section {
 .last h1 {
   font-size: 2.5rem;
   font-weight: 700;
-  color: #111; /* make sure text is dark */
+  color: #111; 
   margin-bottom: 20px;
 }
 
@@ -432,7 +432,7 @@ section {
   align-items: center;
 }
 
-/* Logo */
+
 .footer-left img {
   width: 120px;
 }
